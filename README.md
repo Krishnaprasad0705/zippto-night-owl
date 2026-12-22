@@ -6,7 +6,7 @@ India AI Open, Round 2, Data Analyst (Build).
 
 ## Findings (28 September to 22 November 2026)
 
-- Each night order loses ₹21.52 (about ₹6.31 lakh over 8 weeks). Day orders earn ₹97.17.
+- Each night order loses ₹21.52 (about ₹6.32 lakh over 8 weeks). Day orders earn ₹97.17.
 - Break-even needs about 756 night orders a day, against 524 now.
 - Hyderabad and Gurugram cause about 84% of the night loss.
 - Free delivery raised night orders per user by 14.85%, but lowered night contribution per user from ₹40.30 to ₹27.82.
